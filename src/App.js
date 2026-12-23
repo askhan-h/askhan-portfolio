@@ -12,7 +12,7 @@ import ScrollToTopButton from "./components/ScrollToTopButton";
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white text-gray-800 overflow-x-hidden">
+      <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white text-gray-800 overflow-x-clip">
         <Navbar />
 
         <main className="w-full max-w-7xl mx-auto pt-24">
